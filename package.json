@@ -1,0 +1,23 @@
+{
+  "name": "render-diff",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Visual regression & frame-timing for WebGL, Three.js, PixiJS, and Canvas",
+  "scripts": {
+    "build": "turbo run build",
+    "test": "turbo run test",
+    "lint": "turbo run lint",
+    "dev": "turbo run dev",
+    "docker:build": "turbo run docker:build",
+    "cli": "pnpm --filter @render-diff/cli",
+    "site": "pnpm --filter @render-diff/site"
+  },
+  "devDependencies": {
+    "turbo": "^2.0.0",
+    "typescript": "^5.4.0"
+  },
+  "packageManager": "pnpm@9.0.0",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
