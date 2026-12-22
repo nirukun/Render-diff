@@ -266,4 +266,4 @@ Render-diff/
 
 ## 📄 License
 
-[MIT](./LICENSE) © nirukun
+[MIT](./LICENSE)
