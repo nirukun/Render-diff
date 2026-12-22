@@ -48,15 +48,11 @@ jobs:
         run: |
           docker run --rm render-diff-cli-test --help
 
+      - name: Install Playwright Chromium
+        run: pnpm --filter @render-diff/cli exec playwright install chromium --with-deps
+
       - name: Run integration tests
-        run: |
-          # Start test HTTP server
-          npx http-server packages/cli/test/fixtures -p 34567 -s &
-          sleep 2
-          # Run integration test
-          pnpm --filter @render-diff/cli test:integration
-        env:
-          TEST_URL: http://localhost:34567/test-canvas.html
+        run: pnpm --filter @render-diff/cli test:integration
 
   site:
     name: Site Build & Lint
